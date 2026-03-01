@@ -1,0 +1,17 @@
+{
+    "name": "bmrms-smart-contracts",
+    "version": "1.0.0",
+    "description": "Ethereum Smart Contracts for LEAAS-BMRMS",
+    "main": "index.js",
+    "scripts": {
+        "compile": "hardhat compile",
+        "test": "hardhat test",
+        "deploy:local": "hardhat run scripts/deploy.cjs --network localhost",
+        "deploy:sepolia": "hardhat run scripts/deploy.cjs --network sepolia"
+    },
+    "devDependencies": {
+        "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+        "hardhat": "^2.22.0",
+        "dotenv": "^16.4.5"
+    }
+}
